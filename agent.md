@@ -8,13 +8,13 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Kily: kily.html, or Kevin-Mark-Kily-one-pager.pdf
 
 ## In short
-I'm Kevin. I'm an engineer. I've founded four companies, built AI agents, chosen software for brands and worked in M&A. So I've seen why teams keep paying for some products and cancel the rest. I want to use that to find technical founders for Lightspeed.
+I'm Kevin. I'm an engineer. I've founded four companies, worked at Accenture, built AI agents and chosen software for brands. So I've seen why teams keep paying for some products and cancel the rest. I want to use that to find technical founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. The first was an AI chatbot company, three years before ChatGPT. I know what it is like to sell a new technology, so I can ask a technical founder who will pay for it.
 - $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I spent close to four years inside the software that brands and agencies buy. I know who signs, which budget it comes from and why they cancel.
 - 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can run a founder's product and show you where it breaks.
-- 1,000+ companies screened at an M&A firm, after an MBA in finance at XLRI and CFA Level I. We took that list down to about 60, and I wrote over 50 one-pagers. I can read the product and the balance sheet, and put both in one memo.
+- 3rd in the country in XAT, then an MBA in finance at XLRI and CFA Level I. In one project I helped cut a list of 1,000 companies to about 60, and wrote over 50 one-pagers. I can put the product and the numbers in one memo.
 - 15.8% a year on my own money since 2021, against 11.8% for a Nifty 500 fund. The portfolio peaked at ₹1.16 crore. For the risk it took, it beat 96% of 184 Indian equity funds. I am used to making a call and being measured on it.
 
 ## My story
@@ -33,7 +33,7 @@ Peach Bucket sold childproofing products to parents. I did all of it, from the p
 The question it left me: What is left after every cost?
 
 ### I went back to study what a business is worth (2024 to 2026)
-I came third in the country in XAT and did my MBA in finance at XLRI. At an M&A firm I helped take more than 1,000 companies down to about 60. I was also investing my own money. One share turned ₹100 into ₹431. Another turned ₹100 into ₹23, because I held it long after my reason for buying it was gone.
+I came third in the country in XAT and did my MBA in finance at XLRI. On an M&A project I helped take more than 1,000 companies down to about 60. I was also investing my own money. One share turned ₹100 into ₹431. Another turned ₹100 into ₹23, because I held it long after my reason for buying it was gone.
 The question it left me: What would change my mind?
 
 ### I saw AI from inside large companies (2025 to 2026)
@@ -69,7 +69,7 @@ Product: https://useaiblocks.com/d2c/founders
 - Tests: my Meta ads agent won 9 of its first 39 blind comparisons with a plain model, and 34 of 40 after fixes. The judges were AI models, and they also marked the unchanged plain answers lower the second time, so the true gap is smaller.
 
 ## What my work has taught me to look for in a young AI company
-I have seen software as an engineer, as a customer, as a founder and as an analyst in M&A. Each one showed me something that I would have missed from the others.
+I have seen software as an engineer, as a customer, as a founder and from inside Accenture. Each one showed me something that I would have missed from the others.
 
 ### The two versions that read the store's own sales came out on top
 - A plain AI model, which saw only the ad figures: 65
@@ -120,7 +120,7 @@ How the market gets bigger:
 - Then $200B Brands in other countries What the world spends on retail ads in 2026. Kily already sells its plans in dollars, and Amazon has opened its ad system to outside agents.
 
 ## Six disciplines I would bring to every new founder you meet
-I have worked in AI, finance, M&A, advertising and go-to-market, and as a founder. I did it in companies from one person to Accenture, and I studied mechanical engineering before that. So I can check the product, the buyer, the founder and the numbers of one company in the same week.
+I have worked in AI, advertising and go-to-market, studied finance, and founded four companies. I did it in companies from one person to Accenture, and I studied mechanical engineering before that. So I can check the product, the buyer, the founder and the numbers of one company in the same week.
 ### AI
 - Where I learned it: I built an AI operating system for D2C brands and a library of about 500 agents, and I worked on an AI system for C-suite leaders at Accenture.
 - What I ask a new company: Does the product work, and could another team copy it in a month?
@@ -151,8 +151,8 @@ I have worked in AI, finance, M&A, advertising and go-to-market, and as a founde
 - How I find the answer: I rebuild the profit on one order from the price, the commission, the delivery, the ads and the returns. Then I size the market from the number of customers and what each one pays.
 - What you get: The profit on one customer, the size of the market, and what has to be true.
 - Used on my own portfolio since 2021
-### M&A
-- Where I learned it: At Acumen Advisors I helped take more than 1,000 companies down to about 60, wrote over 50 one-pagers and prepared three deal books.
+### Market mapping
+- Where I learned it: On an M&A project at Acumen Advisors during my MBA, I helped take more than 1,000 companies down to about 60, wrote over 50 one-pagers and prepared three deal books.
 - What I ask a new company: Who else does this, and who could want to buy the company one day?
 - How I find the answer: I list every company in the market, remove the ones that fail on clear rules, and write down why each one went.
 - What you get: A map of the market, a shortlist with reasons, and the likely buyers.
@@ -163,7 +163,7 @@ I have worked in AI, finance, M&A, advertising and go-to-market, and as a founde
 - Build an agent that looks for new projects every night. It would read new code, papers, launches and hackathon results, and pick out projects that are growing. I already run agents that check brands overnight, so I can have a first version working in a month.
 - Use the project before I write to the founder. I would run the code, note what worked and what broke, and send that. An engineer is more likely to answer someone who has used the product.
 - Ask the buyers what they are about to pay for. I know a lot of people in D2C and e-commerce, from the brands to the agencies that serve them. I would call a few of them each month, and ask which new tools they are testing and which ones they have cancelled.
-- Take the long list down to a memo. I did this at an M&A firm, from more than 1,000 companies to about 60. My one-pager on Kily shows how I would write one for you.
+- Take the long list down to a memo. I did this on an M&A project during my MBA, from more than 1,000 companies to about 60. My one-pager on Kily shows how I would write one for you.
 
 ## First three months
 - First two weeks: Map one market. I would pick one theme with a partner, starting with how companies decide which work an AI agent can be trusted with. I would list every company in it, with the founder, the stage and the public numbers.
@@ -176,7 +176,7 @@ I have worked in AI, finance, M&A, advertising and go-to-market, and as a founde
 - October 2020 to May 2024: Brandslane, media buyer. 1,500+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work.
 - Peach Bucket: my own childproofing brand. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II result awaited.
-- 2025: Acumen Advisors, M&A. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
+- 2025: Acumen Advisors, an M&A project during the MBA. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
 - 2025: Ola Electric, strategy and go-to-market.
 - April to May 2026: AllHome, go-to-market.
 - May to October 2026: Accenture, requirements and design of an AI system for C-suite leaders.
