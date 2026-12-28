@@ -4,7 +4,7 @@ const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion: re
 let len;const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 
 /* light and dark */
-const tb=$('.theme'),KEY='km-theme-e';
+const tb=$('.theme'),KEY='km-theme-e2';
 const label=()=>{const d=root.dataset.theme==='dark';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.querySelector('span').textContent=d?'Light':'Dark';
   $('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--bg').trim()};
 const flip=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(KEY,root.dataset.theme)}catch{}label()};
@@ -73,7 +73,11 @@ function tick(){raf=0;let busy=false;const vh=innerHeight;
 addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);document.fonts?.ready.then(kick);kick();setTimeout(kick,1900);
 
 /* the app: press a name to see that screen */
-const sh=$('.shots');if(sh){const im=$('img',sh),so=$('source',sh),cp=$('figcaption',sh),bs=$$('button',sh);bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));const n=b.dataset.n,l=new Image,go=()=>{if(b.getAttribute('aria-pressed')!=='true')return;so.srcset=`a/app-${n}-m.webp`;im.src=`a/app-${n}.webp`;im.alt=`The app's ${b.textContent.toLowerCase()} screen`;cp.textContent=b.dataset.c;sh.classList.remove('sw3')};sh.classList.add('sw3');l.onload=l.onerror=()=>setTimeout(go,calm?0:180);l.src=`a/app-${n}${matchMedia('(max-width:700px)').matches?'-m':''}.webp`})}
+const sh=$('.shots');if(sh){const im=$('img',sh),so=$('source',sh),cp=$('figcaption',sh),bs=$$('button',sh),D=()=>root.dataset.theme==='dark'?'-d':'';let seq=0;
+  const show=(b,soft)=>{const n=b.dataset.n,d=D(),k=++seq,l=new Image,go=()=>{if(k!==seq)return;so.srcset=`a/app-${n}-m${d}.webp`;im.src=`a/app-${n}${d}.webp`;im.alt=`The app's ${b.textContent.toLowerCase()} screen`;cp.textContent=b.dataset.c;sh.classList.remove('sw3')};if(soft)sh.classList.add('sw3');l.onload=l.onerror=()=>setTimeout(go,soft&&!calm?180:0);l.src=`a/app-${n}${matchMedia('(max-width:700px)').matches?'-m':''}${d}.webp`};
+  const cur=()=>bs.find(b=>b.getAttribute('aria-pressed')==='true')||bs[0];
+  bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));show(b,true)});
+  if(D())show(cur());new MutationObserver(()=>show(cur())).observe(root,{attributes:true,attributeFilter:['data-theme']})}
 /* tabs */
 const ts=$$('[role=tab]'),ps=$$('[role=tabpanel]');if(ts.length){const show=i=>{ts.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});ps.forEach((p,k)=>{p.hidden=k!==i;p.classList.remove('on')});const t=ts[i],bx=t.parentElement;bx.scrollTo({left:t.offsetLeft-bx.offsetLeft-40,behavior:calm?'auto':'smooth'});requestAnimationFrame(()=>requestAnimationFrame(()=>ps[i].classList.add('on')))};
   ts.forEach((t,i)=>{t.onclick=()=>show(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+ts.length)%ts.length;show(n);ts[n].focus({preventScroll:true})}}});new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){ps[0].classList.add('on');o.disconnect()}},{threshold:.3}).observe(ps[0])}
