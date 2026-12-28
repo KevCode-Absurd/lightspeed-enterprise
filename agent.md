@@ -7,6 +7,9 @@ GitHub: https://github.com/KevCode-Absurd
 ## In one line
 I am a mechanical engineer with an MBA in finance. I build AI agents and test them until they fail.
 
+## Why Lightspeed
+Lightspeed calls itself early believers in what's next. I started an AI chatbot company in 2019, three years before ChatGPT. Being early is only half of it. I can also test what a founder has built: read it, run it, break it, and ask who pays.
+
 ## The app I am proudest of: an AI operating system for D2C brands
 - What it does: brings a store's orders, ads and costs into one place, checks them overnight, gives the team one short list each morning.
 - Built since 1 December 2026 with AI coding agents. More than 6,000 automated tests. Four brands run on it today.
@@ -31,7 +34,7 @@ I am a mechanical engineer with an MBA in finance. I build AI agents and test th
 ## Before this
 - 2019: B.E. Mechanical Engineering, Anna University, Chennai. Summer 2017 at Icam, Lille.
 - October 2019: founded AbsurdAI (chatbots for businesses) and Xperuse (marketing consultancy, more than Rs 80 lakh earned).
-- 2020 to 2024: performance marketing. 1,000+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work. A jewellery brand grew from Rs 5 lakh to Rs 70 lakh a month in three years; repeat buyers went from 10% to 30%.
+- 2020 to 2024: performance marketing. 1,500+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work. A jewellery brand grew from Rs 5 lakh to Rs 70 lakh a month in three years; repeat buyers went from 10% to 30%.
 - Peach Bucket: my own childproofing brand, run end to end. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II exam written, result awaited.
 - 2025: M&A at Acumen Advisors. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
@@ -49,9 +52,9 @@ I am a mechanical engineer with an MBA in finance. I build AI agents and test th
 - Lessons: let winners run, cut losers early, set a target price, and when one leg of a thesis breaks, look at all of it again.
 
 ## First three months
-- Two weeks: my blind test, run on the AI companies the team is looking at, one page on each.
-- One month: an agent that watches GitHub, arXiv and hackathon winners and sends a morning brief.
-- Three months: one theme with a clear recommendation.
+- Two weeks: run my blind test on five AI companies you are already looking at and write one page on each.
+- One month: an agent that watches GitHub, arXiv and hackathon winners overnight and sends the team a brief each morning.
+- Three months: one enterprise theme with a clear recommendation and ten founders I have met in it.
 
 ## Why I would be a good investor
 I have been the engineer, the marketer, the founder and the analyst, and I can build what I need to answer a question. AI lets one person test a product, study its customers and check its numbers in far less time than before. At Lightspeed that would reach many founders at once.
