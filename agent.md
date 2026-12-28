@@ -11,7 +11,7 @@ One-pager on Kily: kily.html, or Kevin-Mark-Kily-one-pager.pdf
 I'm Kevin. I'm an engineer. I've founded four companies, worked at Accenture, built AI agents and chosen software for brands. So I've seen why teams keep paying for some products and cancel the rest. I want to use that to find technical founders for Lightspeed.
 
 ## Five facts and how each one helps
-- 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. The first was an AI chatbot company, three years before ChatGPT. I know what it is like to sell a new technology, so I can ask a technical founder who will pay for it.
+- 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. The first built AI chatbots, three years before ChatGPT. My marketing consultancy earned over ₹80 lakh, with US fintech clients. So I can ask a technical founder who will pay.
 - $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I spent close to four years inside the software that brands and agencies buy. I know who signs, which budget it comes from and why they cancel.
 - 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can run a founder's product and show you where it breaks.
 - 3rd in the country in XAT, then an MBA in finance at XLRI and CFA Level I. In one project I helped cut a list of 1,000 companies to about 60, and wrote over 50 one-pagers. I can put the product and the numbers in one memo.
@@ -21,7 +21,7 @@ I'm Kevin. I'm an engineer. I've founded four companies, worked at Accenture, bu
 My father ran a business, and I grew up wanting to know how things worked. I studied machines first, and I have been working with startups ever since. Each one left me with a question I still ask.
 
 ### I was building chatbots three years before ChatGPT (2019)
-I finished my mechanical engineering degree and founded AbsurdAI that October, along with a marketing consultancy that went on to earn more than ₹80 lakh. The chatbots were early and the consultancy had customers from the start. That difference taught me to ask who needs something now, however good the technology is.
+I finished my mechanical engineering degree and founded AbsurdAI that October, along with a marketing consultancy that had US fintech clients. It went on to earn more than ₹80 lakh and kept over 90% of it as profit. The chatbots were early and the consultancy had customers from the start. That difference taught me to ask who needs something now, however good the technology is.
 The question it left me: Who needs this today?
 
 ### Then I spent close to four years as the customer (2020 to 2024)
@@ -128,7 +128,7 @@ I have worked in AI, advertising and go-to-market, studied finance, and founded 
 - What you get: One page on what works, what breaks and what is hard to copy.
 - Used in D2C brands and a global consulting firm
 ### Founder
-- Where I learned it: I have founded four companies since 2019. The first built AI chatbots, three years before ChatGPT.
+- Where I learned it: I have founded four companies since 2019. The first built AI chatbots, three years before ChatGPT, and my marketing consultancy earned over ₹80 lakh.
 - What I ask a new company: Why is this founder the right person for this problem?
 - How I find the answer: I ask how they found their first ten users and what they changed after that. I have done it four times, so I can follow up on the details.
 - What you get: A clear view on the founder, with notes from people who have worked with them.
@@ -172,7 +172,7 @@ I have worked in AI, advertising and go-to-market, studied finance, and founded 
 
 ## Work and study
 - 2019: B.E. Mechanical Engineering, Anna University, Chennai.
-- October 2019: founded AbsurdAI (chatbots) and Xperuse (marketing consultancy, more than Rs 80 lakh earned).
+- October 2019: founded AbsurdAI (chatbots) and Xperuse (marketing consultancy with US fintech clients, more than Rs 80 lakh earned at a net margin above 90%).
 - October 2020 to May 2024: Brandslane, media buyer. 1,500+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work.
 - Peach Bucket: my own childproofing brand. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II result awaited.
