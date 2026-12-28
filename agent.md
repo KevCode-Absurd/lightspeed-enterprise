@@ -8,12 +8,12 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Kily: kily.html, or Kevin-Mark-Kily-one-pager.pdf
 
 ## In short
-I'm Kevin. I'm an engineer. I've founded four companies, built AI for senior leaders, bought the software that founders sell, worked in M&A and invested my own money. I want to use all of it to find technical founders for Lightspeed.
+I'm Kevin. I'm an engineer. I've founded four companies, built AI agents, chosen software for brands and worked in M&A. So I've seen why teams keep paying for some products and cancel the rest. I want to use that to find technical founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. The first was an AI chatbot company, three years before ChatGPT. I know what it is like to sell a new technology, so I can ask a technical founder who will pay for it.
 - $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I spent close to four years inside the software that brands and agencies buy. I know who signs, which budget it comes from and why they cancel.
-- 2 AI systems built and deployed, one for C-suite leaders at Accenture and one for D2C brands. The second runs on four brands, with more than 30 planned by the end of January. I can run a founder's product, test it against a plain model and show you where it breaks.
+- 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can run a founder's product and show you where it breaks.
 - 1,000+ companies screened at an M&A firm, after an MBA in finance at XLRI and CFA Level I. We took that list down to about 60, and I wrote over 50 one-pagers. I can read the product and the balance sheet, and put both in one memo.
 - 15.8% a year on my own money since 2021, against 11.8% for a Nifty 500 fund. The portfolio peaked at ₹1.16 crore. For the risk it took, it beat 96% of 184 Indian equity funds. I am used to making a call and being measured on it.
 
@@ -37,7 +37,7 @@ I came third in the country in XAT and did my MBA in finance at XLRI. At an M&A 
 The question it left me: What would change my mind?
 
 ### I saw AI from inside large companies (2025 to 2026)
-At Accenture I built and deployed an AI system that gave C-suite leaders a view of their markets. At Ola Electric I worked on the Roadster launch and tracked more than 1,175 stores. At AllHome I met distributors in a very traditional trade, and looked for the incentive that would make them try an AI tool. In each one, good technology still had to change how people worked.
+At Accenture I worked on the requirements and design of an AI system that gave C-suite leaders a view of their markets. At Ola Electric I worked on the Roadster launch and tracked more than 1,175 stores. At AllHome I met distributors in a very traditional trade, and looked for the incentive that would make them try an AI tool. In each one, good technology still had to change how people worked.
 The question it left me: Will people change how they work for it?
 
 ### Now I build agents, and I try to break them (Now)
@@ -68,6 +68,41 @@ Product: https://useaiblocks.com/d2c/founders
 
 - Tests: my Meta ads agent won 9 of its first 39 blind comparisons with a plain model, and 34 of 40 after fixes. The judges were AI models, and they also marked the unchanged plain answers lower the second time, so the true gap is smaller.
 
+## What my work has taught me to look for in a young AI company
+I have seen software as an engineer, as a customer, as a founder and as an analyst in M&A. Each one showed me something that I would have missed from the others.
+
+### The two versions that read the store's own sales came out on top
+- A plain AI model, which saw only the ad figures: 65
+- My agents, which saw only the ad figures: 74
+- Detailed written instructions, with the store's sales: 84
+- My agents, with the store's sales: 86
+Average score out of 100 from 20 AI judges, who did not know which answer was which. Good instructions came close to my product, so instructions alone are easy to copy. The store's own data made the larger difference. So the first thing I would ask an AI founder is what their product can see that a plain model cannot.
+
+- Something a customer would miss. Brands try a new tool easily and drop it just as easily. The ones we kept had become part of the daily work, so somebody would have noticed on the day it stopped. I would ask: What breaks at your customer's office if they switch you off tomorrow?
+- A small limit before full freedom. My app asks before every change, and it can earn more freedom one job at a time. A bank or a hospital will expect the same from any agent. I would ask: What can the agent do today without asking, and what happens when it is wrong?
+- One job done very well. I started with a library of agents for every kind of work. Then I narrowed it to one kind of company, because a brand wants an expert on brands. I would ask: Which job do you do better than anyone, and who pays for it?
+- A margin that is still there without free credits. An AI company can look profitable while its cloud credits last and its team corrects mistakes by hand. I would put both costs back in, the way I would clean up the accounts of a company being sold. I would ask: What does one customer cost you at full price, with the people who check the work?
+- A person who can say yes. At Accenture I worked on the requirements and the design of an AI system for C-suite leaders. In a large company, someone has to decide what the system may see and who answers for a mistake. I would ask: Who signs, which budget pays, and who can still stop it?
+- Something that grows with every customer. Models get better and cheaper for everyone at the same time. I look for what a company learns from each customer that a new rival would have to learn from zero. I would ask: What do you know after 50 customers that you did not know after five?
+
+### Where I would trust an AI agent, and how far
+It depends on how easily someone can check the work, and on what a mistake would cost.
+
+| The work | I would let the agent | And check this first |
+|---|---|---|
+| Easy to check and cheap to fix, like sorting requests | Do it alone | How often a person changes the result |
+| Easy to check and costly to fix, like prices or ad budgets | Act inside a limit | Whether the limit sits in the code, where the model cannot change it |
+| Hard to check and cheap to fix, like summaries | Do it, while someone checks a sample | How often it sounds sure and is wrong |
+| Hard to check and costly to fix, like credit or health | Prepare it for a person | Who answers for the decision |
+
+### What I think happens next with AI at work
+1. Building an agent gets easy. Models keep getting cheaper, so a good demo tells you less about the company every month.
+2. A company runs many of them. They will come from different suppliers and touch the same customers, prices and money.
+3. The hard part is deciding what each may do. Someone has to set the limits, see what happened and undo a mistake.
+4. New companies sell that control. This is the first market I would map for you. I have had to build a small version of it for my own agents.
+
+I would be wrong if the companies that make the models include this for free and customers are happy with it. So I would watch who large companies buy it from.
+
 ## The company I would back: Kily
 I would back Kily, whose AI agents run a brand's ads and prices across India's marketplaces
 Sankalp Mehrotra ran monetisation at Flipkart, which is the team that sells ads there. Anurag Singh sold two companies to the Affle group, and Sharad Chitlangia came from Amazon Ads. They started Kily in Bengaluru in March 2025.
@@ -87,7 +122,7 @@ How the market gets bigger:
 ## Six disciplines I would bring to every new founder you meet
 I have worked in AI, finance, M&A, advertising and go-to-market, and as a founder. I did it in companies from one person to Accenture, and I studied mechanical engineering before that. So I can check the product, the buyer, the founder and the numbers of one company in the same week.
 ### AI
-- Where I learned it: I built an AI operating system for D2C brands, a library of about 500 agents, and an AI system for C-suite leaders at Accenture.
+- Where I learned it: I built an AI operating system for D2C brands and a library of about 500 agents, and I worked on an AI system for C-suite leaders at Accenture.
 - What I ask a new company: Does the product work, and could another team copy it in a month?
 - How I find the answer: I run the code, try to break it, and test it blind against a plain AI model. My own ads agent went through the same test before I trusted it.
 - What you get: One page on what works, what breaks and what is hard to copy.
@@ -144,7 +179,7 @@ I have worked in AI, finance, M&A, advertising and go-to-market, and as a founde
 - 2025: Acumen Advisors, M&A. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
 - 2025: Ola Electric, strategy and go-to-market.
 - April to May 2026: AllHome, go-to-market.
-- May to October 2026: Accenture, built and deployed an AI system for C-suite leaders.
+- May to October 2026: Accenture, requirements and design of an AI system for C-suite leaders.
 - September 2026 to now: founder, AI Blocks.
 
 ## Investing my own money
@@ -152,6 +187,6 @@ I have worked in AI, finance, M&A, advertising and go-to-market, and as a founde
 
 ## Why I can judge a company early
 A new company has very little to look at. There is a founder, an early product, a few customers and a rough set of numbers. I have been the founder, built the product, bought the software and closed the books, so I know what good looks like in each one.
-Each part of my work helps you at a different step. I build agents every day, so I can run a founder's product, break it and tell you how soon someone else could copy it. I used and chose software for brands for close to four years, so I know who signs, who pays and why they leave. At Accenture I saw what it takes to get AI used inside a large company. Finance and M&A help me size the market, find the rivals and write the case for and against.
+So I can help at every step. I can meet technical founders through what I build, run their product and try to break it, call the people who would pay for it, size the market, and write the case for and against.
 I also change my mind when the facts change. My ads agent won only 9 of its first 39 blind tests, so I fixed it and tested it again before I trusted it. I would do the same with a founder. For Kily, the number I would ask for is one brand's profit before and after. If it did not move, I would tell you to pass.
-I started an AI company in 2019, three years before ChatGPT. I like finding something early and working out whether it is real, and I want to do that for Lightspeed with technical founders across India.
+I started an AI company in 2019, three years before ChatGPT, and I have wanted to work in venture for a long time. I like finding something early and working out whether it is real, and I want to do that for Lightspeed with technical founders across India.
