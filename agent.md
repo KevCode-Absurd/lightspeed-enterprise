@@ -8,7 +8,7 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Kily: kily.html, or Kevin-Mark-Kily-one-pager.pdf
 
 ## In short
-I'm Kevin. I'm an engineer. I've founded four companies, worked at Accenture, built AI agents and chosen software for brands. So I've seen why teams keep paying for some products and cancel the rest. I want to use that to find technical founders for Lightspeed.
+I'm Kevin. I'm an engineer who has worked across fintech, healthcare and consumer brands, as a founder, marketer and investor. So I've seen why teams keep paying for some products and cancel the rest. I want to use that to find technical founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. The first built AI chatbots, three years before ChatGPT. My consultancy earned over ₹80 lakh, from fintech to construction. So I can ask a technical founder who will pay.
@@ -120,7 +120,7 @@ How the market gets bigger:
 - Then $200B Brands in other countries What the world spends on retail ads in 2026. Kily already sells its plans in dollars, and Amazon has opened its ad system to outside agents.
 
 ## Six disciplines I would bring to every new founder you meet
-I have worked in AI, advertising and go-to-market, studied finance, and founded four companies. I did it in companies from one person to Accenture, and I studied mechanical engineering before that. So I can check the product, the buyer, the founder and the numbers of one company in the same week.
+I have worked in AI, advertising and go-to-market, studied finance, and founded four companies. I did it in companies from bootstrapped to venture-backed, across fintech, healthcare, construction, software and consumer brands, and I studied mechanical engineering before that. So I can check the product, the buyer, the founder and the numbers of one company in the same week.
 ### AI
 - Where I learned it: I built an AI operating system for D2C brands and a library of about 500 agents, and I worked on an AI system for C-suite leaders at Accenture.
 - What I ask a new company: Does the product work, and could another team copy it in a month?
