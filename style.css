@@ -176,4 +176,6 @@ html:not(.js) .bill,html:not(.js) .hintp{display:none}
 .logo[src*=zave]{filter:none;opacity:1}[data-theme=dark] .logo[src*=zave]{filter:invert(1)}.nb{white-space:nowrap}
 @media(min-width:821px){.links{gap:2px 13px}}
 @media(min-width:821px) and (max-width:1240px) and (max-height:820px){.fact .sp{height:38px;top:10px;right:10px}}
+/* the opening card's own words leave before the next scene's words arrive */
+.open.on .fact.now>*{opacity:var(--o,1);transition:none}.open.on .fact.now>.sp{opacity:0}
 :root{--bg:#F5F5F3;--ink:#111110;--mute:#61615D;--dim:#BDBDB8;--rule:#D5D5D1;--card:#fff;--navy:#111110;--onnavy:#F5F5F3;--acc:#111110}[data-theme=dark]{--bg:#0A0A0A;--ink:#F5F5F3;--mute:#A1A19C;--dim:#454542;--rule:#2C2C2A;--card:#131312;--navy:#050505;--acc:#F5F5F3}
