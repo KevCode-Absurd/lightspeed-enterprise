@@ -32,7 +32,6 @@ $$('.row>button').forEach(b=>b.onclick=()=>{const r=b.parentElement,o=!r.classLi
 $$('.row:not(.open) .more').forEach(m=>m.inert=true);
 
 /* five facts: press one and it says how that helps */
-if(innerWidth<600&&innerHeight>=800)$('.fact.now').setAttribute('aria-expanded',true);
 $$('.fact').forEach(b=>b.onclick=()=>{const o=b.getAttribute('aria-expanded')!=='true';$$('.fact').forEach(x=>x.setAttribute('aria-expanded',x===b&&o));b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop')});
 const roll=$('.roll');if(roll)$('button',roll).onclick=e=>{const s=roll.classList.toggle('stop');e.currentTarget.setAttribute('aria-pressed',s)};
 const io3=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,lp=(a,b,t)=>a+(b-a)*t;
