@@ -4,7 +4,7 @@ const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion: re
 let len;const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 
 /* light and dark */
-const tb=$('.theme'),KEY='km-theme-e2';
+const tb=$('.theme'),KEY='km-theme-e3';
 const label=()=>{const d=root.dataset.theme==='dark';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.querySelector('span').textContent=d?'Light':'Dark';
   $('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--bg').trim()};
 const flip=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(KEY,root.dataset.theme)}catch{}label()};
@@ -35,10 +35,16 @@ const roll=$('.roll');if(roll)$('button',roll).onclick=e=>{const s=roll.classLis
 const io3=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,lp=(a,b,t)=>a+(b-a)*t;
 
 /* the door: the middle tile opens to fill the screen, and I walk along while you read */
-const open=$('.open');let door=null;if(open&&!calm&&innerWidth>820&&(open.classList.add('live'),$('.hero',open).scrollHeight<=innerHeight+2&&$$('.fact',open).every(f=>f.scrollHeight<=f.clientHeight+1)||(open.classList.remove('live'),false))){const D=$('.door',open),now=$('.now',open),spr=$('.sp',now),W=$('.walkme',open),pin=$('.pin',open),ws=$('[data-door]',open)._w;let p=-1,k=0,wx=0,f=1,B=null;
+const open=$('.open');let door=null;if(open&&!calm){const D=$('.door',open),now=$('.now',open),spr=$('.sp',now),W=$('.walkme',open),pin=$('.pin',open),ws=$('[data-door]',open)._w;let p=-1,k=0,wx=0,f=1,B=null;
   $$('.fact',open).forEach((e,i)=>e.style.setProperty('--s',i<2?-1:1));
-  const size=()=>{B=null};addEventListener('resize',size);document.fonts?.ready.then(size);
-  door=()=>{const r=open.getBoundingClientRect(),vw=root.clientWidth,vh=pin.clientHeight;root.classList.toggle('hp',r.bottom>34);if(r.bottom<0){root.classList.remove('dr');return false}
+  const fits=()=>$('.hero',open).scrollHeight<=innerHeight+2&&$$('.fact',open).every(f=>f.scrollHeight<=f.clientHeight+1);
+  const arm=()=>{const next=open.nextElementSibling,was=open.classList.contains('live'),y=next.getBoundingClientRect().top;let ok=false;open.classList.add('live');
+    if(innerWidth>820)for(const z of[1,.95,.9]){open.style.setProperty('--z',z);if(fits()){ok=true;break}}
+    B=null;if(!ok){open.classList.remove('live','on');open.style.removeProperty('--z');root.classList.remove('hp','dr');D.style.clipPath='';W.style.transform=''}
+    if(ok!==was){p=-1;const d=next.getBoundingClientRect().top-y;if(y<=0&&Math.abs(d)>1){const to=scrollY+d;len?len.scrollTo(to,{immediate:true,force:true}):scrollTo({top:to,behavior:'instant'})}}
+    kick()};
+  let at=0;const later=()=>{clearTimeout(at);at=setTimeout(arm,120)};addEventListener('resize',later);document.addEventListener('visibilitychange',later);addEventListener('pageshow',later);document.fonts?.ready.then(arm);queueMicrotask(arm);
+  door=()=>{if(!open.classList.contains('live'))return false;const r=open.getBoundingClientRect(),vw=root.clientWidth,vh=pin.clientHeight;root.classList.toggle('hp',r.bottom>34);if(r.bottom<0){root.classList.remove('dr');return false}
     if(!B){const q=pin.getBoundingClientRect(),n=now.getBoundingClientRect(),s=spr.getBoundingClientRect();B={l:n.left-q.left,t:n.top-q.top,w:n.width,h:n.height,sx:s.left-q.left+s.width/2,sy:s.bottom-q.top,sh:s.height}}
     const goal=clamp(-r.top/(r.height-vh));if(p<0)p=goal;p+=(goal-p)*.14;const o=io3(clamp(p/.42)),rd=clamp((p-.36)/.5),on=p>.004;open.classList.toggle('on',on);
     if(on)D.style.clipPath=`inset(${lp(B.t,0,o).toFixed(1)}px ${lp(vw-B.l-B.w,0,o).toFixed(1)}px ${lp(vh-B.t-B.h,0,o).toFixed(1)}px ${lp(B.l,0,o).toFixed(1)}px)`;
@@ -68,7 +74,7 @@ const deep=$('.deep');let lift=null;if(deep&&!calm){const world=$('.world',deep)
 /* one frame loop: it only runs while something moves */
 let raf=0;const kick=()=>{raf||=requestAnimationFrame(tick)};
 function tick(){raf=0;let busy=false;const vh=innerHeight;
-  $$('[data-read]').forEach(p=>{const r=p.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;const q=calm?1:clamp((vh*.86-r.top)/(r.height+vh*.34)),n=q*p._w.length;p._w.forEach((s,i)=>s.classList.toggle('lit',i<n))});
+  $$('[data-read],.open:not(.live) [data-door]').forEach(p=>{const r=p.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;const q=calm?1:clamp((vh*.86-r.top)/(r.height+vh*.34)),n=q*p._w.length;p._w.forEach((s,i)=>s.classList.toggle('lit',i<n))});
   for(const f of[door,road,lift])if(f&&f())busy=true;if(busy)kick()}
 addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);document.fonts?.ready.then(kick);kick();setTimeout(kick,1900);
 
@@ -77,7 +83,7 @@ const sh=$('.shots');if(sh){const im=$('img',sh),so=$('source',sh),cp=$('figcapt
   const show=(b,soft)=>{const n=b.dataset.n,d=D(),k=++seq,l=new Image,go=()=>{if(k!==seq)return;so.srcset=`a/app-${n}-m${d}.webp`;im.src=`a/app-${n}${d}.webp`;im.alt=`The app's ${b.textContent.toLowerCase()} screen`;cp.textContent=b.dataset.c;sh.classList.remove('sw3')};if(soft)sh.classList.add('sw3');l.onload=l.onerror=()=>setTimeout(go,soft&&!calm?180:0);l.src=`a/app-${n}${matchMedia('(max-width:700px)').matches?'-m':''}${d}.webp`};
   const cur=()=>bs.find(b=>b.getAttribute('aria-pressed')==='true')||bs[0];
   bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));show(b,true)});
-  if(D())show(cur());new MutationObserver(()=>show(cur())).observe(root,{attributes:true,attributeFilter:['data-theme']})}
+  if(im.getAttribute('src')!==`a/app-over${D()}.webp`)show(cur());new MutationObserver(()=>show(cur())).observe(root,{attributes:true,attributeFilter:['data-theme']})}
 /* tabs */
 const ts=$$('[role=tab]'),ps=$$('[role=tabpanel]');if(ts.length){const show=i=>{ts.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});ps.forEach((p,k)=>{p.hidden=k!==i;p.classList.remove('on')});const t=ts[i],bx=t.parentElement;bx.scrollTo({left:t.offsetLeft-bx.offsetLeft-40,behavior:calm?'auto':'smooth'});requestAnimationFrame(()=>requestAnimationFrame(()=>ps[i].classList.add('on')))};
   ts.forEach((t,i)=>{t.onclick=()=>show(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+ts.length)%ts.length;show(n);ts[n].focus({preventScroll:true})}}});new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){ps[0].classList.add('on');o.disconnect()}},{threshold:.3}).observe(ps[0])}
