@@ -4,7 +4,7 @@ const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion: re
 let len;const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 
 /* light and dark */
-const tb=$('.theme'),KEY='km-theme-e3';
+const tb=$('.theme'),KEY='km-theme-e4';
 const label=()=>{const d=root.dataset.theme==='dark';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.querySelector('span').textContent=d?'Light':'Dark';
   $('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--bg').trim()};
 const flip=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(KEY,root.dataset.theme)}catch{}label()};
@@ -99,5 +99,25 @@ const fu=$('.funds');if(fu){const box=$('.fdots',fu),me=$('.fme',fu),out=$('outp
 
 /* smooth wheel scrolling; touch keeps the phone's own */
 if(!calm&&window.Lenis){root.style.scrollBehavior='auto';len=new Lenis({autoRaf:true,lerp:.11,allowNestedScroll:true,anchors:{offset:-76}})}
+
+/* the video: opens over the page. A link that ends in #video opens it too */
+const fd=$('.film');if(fd&&fd.showModal){const v=$('video',fd),HV='#video';
+  const watch=from=>{if(fd.open)return;const a=from&&from.getBoundingClientRect();menu.classList.contains('on')&&setMenu(false);fd.showModal();root.classList.add('lock');len&&len.stop();const p=v.play();p&&p.catch(()=>{});v.focus({preventScroll:true});
+    if(a&&a.width&&!calm){const b=v.getBoundingClientRect();v.animate([{transformOrigin:'0 0',transform:`translate(${a.left-b.left}px,${a.top-b.top}px) scale(${a.width/b.width},${a.height/b.height})`},{transformOrigin:'0 0',transform:'none'}],{duration:620,easing:'cubic-bezier(.6,0,.15,1)'})}};
+  $$('[data-film]').forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();e.stopPropagation();watch(a===W&&W.matches(':hover')?$('.peek',a):$('.still,.dv',a));roll(pk,W,false);dq()}));
+  $('.film-x',fd).onclick=()=>fd.close();fd.addEventListener('close',()=>{v.pause();root.classList.remove('lock');len&&len.start();if(location.hash===HV)history.replaceState(null,'',location.pathname+location.search)});
+  const W=$('.links .watch'),pk=$('.peek video',W),roll=(v,b,o)=>{if(o){const q=v.play();q&&q.then(()=>b.classList.add('play')).catch(()=>{})}else{v.pause();b.classList.remove('play')}};
+  /* pointing at it at the top of the page opens it up without sound */
+  if(!calm&&matchMedia('(hover:hover) and (pointer:fine)').matches){W.addEventListener('pointerenter',()=>roll(pk,W,true));W.addEventListener('pointerleave',()=>roll(pk,W,false));W.addEventListener('focus',()=>W.matches(':focus-visible')&&roll(pk,W,true));W.addEventListener('blur',()=>roll(pk,W,false))}
+  /* once you scroll it shrinks into the bottom right, and steps aside when the footer is in view */
+  const dk=$('.dock'),dvv=$('video',dk),ft=$('footer'),scenes=$$('.road,.deep');let gone=false,was='top',dr=0;try{gone=sessionStorage.getItem('km-dock')==='off'}catch{}
+  const dock=()=>{dr=0;const vh=innerHeight,st=scrollY<vh*.3?'top':ft.getBoundingClientRect().top<vh-30?'end':'on',o=st==='on'&&!gone&&!fd.open,had=dk.classList.contains('on');
+    dk.classList.toggle('sm',scenes.some(e=>{const r=e.getBoundingClientRect();return e.classList.contains('live')&&r.top<vh*.5&&r.bottom>vh*.6}));
+    if(o&&!had){dk.classList.add('on');root.classList.add('docked');const e=dk.firstElementChild;
+      if(!calm){const a=$('.still',W).getBoundingClientRect(),d=e.getBoundingClientRect(),q=was==='top'&&a.bottom>0;e.animate(q?[{transformOrigin:'0 0',transform:`translate(${a.left-d.left}px,${a.top-d.top}px) scale(${a.width/d.width})`},{transformOrigin:'0 0',transform:'none'}]:[{transform:'translateY(40px)'},{transform:'none'}],{duration:q?800:420,easing:'cubic-bezier(.5,0,.1,1)'});roll(dvv,dk,true)}}
+    else if(!o&&had){dk.classList.remove('on');root.classList.remove('docked');roll(dvv,dk,false)}was=st};
+  const dq=()=>{dr||=requestAnimationFrame(dock)};addEventListener('scroll',dq,{passive:true});addEventListener('resize',dq);fd.addEventListener('close',dq);dq();
+  $('.dx',dk).onclick=()=>{gone=true;try{sessionStorage.setItem('km-dock','off')}catch{}dock()};
+  if(location.hash===HV)watch();addEventListener('hashchange',()=>location.hash===HV&&watch())}
 window.KM={$,$$,calm,clamp};
 })();
