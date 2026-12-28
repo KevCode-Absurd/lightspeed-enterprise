@@ -8,7 +8,7 @@ const tb=$('.theme'),KEY='km-theme-e';
 const label=()=>{const d=root.dataset.theme==='dark';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.querySelector('span').textContent=d?'Light':'Dark';
   $('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--bg').trim()};
 const flip=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(KEY,root.dataset.theme)}catch{}label()};
-tb.onclick=()=>{if(document.startViewTransition&&!calm){const r=tb.getBoundingClientRect();root.style.setProperty('--vx',r.left+r.width/2+'px');root.style.setProperty('--vy',r.top+r.height/2+'px');root.classList.add('vt');document.startViewTransition(flip).finished.catch(()=>{}).finally(()=>root.classList.remove('vt'))}else{root.classList.add('fade');flip();setTimeout(()=>root.classList.remove('fade'),500)}};label();
+tb.onclick=()=>{if(document.startViewTransition&&!calm){const r=tb.getBoundingClientRect();root.style.setProperty('--vx',r.left+r.width/2+'px');root.style.setProperty('--vy',r.top+r.height/2+'px');root.classList.add('vt');const v=document.startViewTransition(flip);v.ready.catch(()=>{});v.finished.catch(()=>{}).finally(()=>root.classList.remove('vt'))}else{root.classList.add('fade');flip();setTimeout(()=>root.classList.remove('fade'),500)}};label();
 
 /* menu */
 const menu=$('.menu'),mb=$('.menu-open'),rest=$$('main,footer');
@@ -31,13 +31,11 @@ $$('.who').forEach(b=>{let t;b.onclick=()=>{$$('.who.say').forEach(x=>x!==b&&x.c
 $$('.row>button').forEach(b=>b.onclick=()=>{const r=b.parentElement,o=!r.classList.contains('open');$$('.row.open',r.parentElement).forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded',false);$('.more',x).inert=true});if(o){r.classList.add('open');b.setAttribute('aria-expanded',true);$('.more',r).inert=false}});
 $$('.row:not(.open) .more').forEach(m=>m.inert=true);
 
-/* five facts: press one and it says how that helps */
-$$('.fact').forEach(b=>b.onclick=()=>{const o=b.getAttribute('aria-expanded')!=='true';$$('.fact').forEach(x=>x.setAttribute('aria-expanded',x===b&&o));b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop')});
 const roll=$('.roll');if(roll)$('button',roll).onclick=e=>{const s=roll.classList.toggle('stop');e.currentTarget.setAttribute('aria-pressed',s)};
 const io3=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,lp=(a,b,t)=>a+(b-a)*t;
 
 /* the door: the middle tile opens to fill the screen, and I walk along while you read */
-const open=$('.open');let door=null;if(open&&!calm&&(innerWidth>820||innerHeight>=700)){open.classList.add('live');const D=$('.door',open),now=$('.now',open),spr=$('.sp',now),W=$('.walkme',open),pin=$('.pin',open),ws=$('[data-door]',open)._w;let p=-1,k=0,wx=0,f=1,B=null;
+const open=$('.open');let door=null;if(open&&!calm&&innerWidth>820&&(open.classList.add('live'),$('.hero',open).scrollHeight<=innerHeight+2&&$$('.fact',open).every(f=>f.scrollHeight<=f.clientHeight+1)||(open.classList.remove('live'),false))){const D=$('.door',open),now=$('.now',open),spr=$('.sp',now),W=$('.walkme',open),pin=$('.pin',open),ws=$('[data-door]',open)._w;let p=-1,k=0,wx=0,f=1,B=null;
   $$('.fact',open).forEach((e,i)=>e.style.setProperty('--s',i<2?-1:1));
   const size=()=>{B=null};addEventListener('resize',size);document.fonts?.ready.then(size);
   door=()=>{const r=open.getBoundingClientRect(),vw=root.clientWidth,vh=pin.clientHeight;root.classList.toggle('hp',r.bottom>34);if(r.bottom<0){root.classList.remove('dr');return false}
@@ -74,22 +72,18 @@ function tick(){raf=0;let busy=false;const vh=innerHeight;
   for(const f of[door,road,lift])if(f&&f())busy=true;if(busy)kick()}
 addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);document.fonts?.ready.then(kick);kick();setTimeout(kick,1900);
 
-/* the switch that taught me something */
-const sw=$('.sw');if(sw){const tx=$('#autot'),b=$('b',sw);let iv;sw.onclick=()=>{const on=sw.getAttribute('aria-checked')!=='true';sw.setAttribute('aria-checked',on);clearInterval(iv);if(on){let s=600;const d=()=>b.textContent=`Starts in ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;d();iv=setInterval(()=>{s--;d();if(s<=0){clearInterval(iv);b.textContent='Auto is on'}},1000);tx.textContent=tx.dataset.on}else{b.textContent='Turn on Auto';tx.textContent=tx.dataset.off}}}
+/* the app: press a name to see that screen */
+const sh=$('.shots');if(sh){const im=$('img',sh),so=$('source',sh),cp=$('figcaption',sh),bs=$$('button',sh);bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));const n=b.dataset.n,l=new Image,go=()=>{if(b.getAttribute('aria-pressed')!=='true')return;so.srcset=`a/app-${n}-m.webp`;im.src=`a/app-${n}.webp`;im.alt=`The app's ${b.textContent.toLowerCase()} screen`;cp.textContent=b.dataset.c;sh.classList.remove('sw3')};sh.classList.add('sw3');l.onload=l.onerror=()=>setTimeout(go,calm?0:180);l.src=`a/app-${n}${matchMedia('(max-width:700px)').matches?'-m':''}.webp`})}
 /* tabs */
 const ts=$$('[role=tab]'),ps=$$('[role=tabpanel]');if(ts.length){const show=i=>{ts.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});ps.forEach((p,k)=>{p.hidden=k!==i;p.classList.remove('on')});const t=ts[i],bx=t.parentElement;bx.scrollTo({left:t.offsetLeft-bx.offsetLeft-40,behavior:calm?'auto':'smooth'});requestAnimationFrame(()=>requestAnimationFrame(()=>ps[i].classList.add('on')))};
   ts.forEach((t,i)=>{t.onclick=()=>show(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+ts.length)%ts.length;show(n);ts[n].focus({preventScroll:true})}}});new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){ps[0].classList.add('on');o.disconnect()}},{threshold:.3}).observe(ps[0])}
-/* bring me a company */
+/* six disciplines */
 const desk=$('.desk');if(desk){const co=JSON.parse(desk.dataset.co),pp=$('.paper',desk),dd=$$('dd',desk),pn=$('.p-name',desk),own=$('.own span',desk),bs=$$('.picks button',desk);bs.forEach((b,i)=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));pp.classList.add('sw2');setTimeout(()=>{pn.textContent=co[i][0];dd.forEach((d,k)=>d.textContent=co[i][k+1]);own.textContent=co[i][dd.length+1];pp.classList.remove('sw2')},calm?0:260)})}
 
-/* what it takes to be worth a billion dollars */
-const bl=$('.bill');if(bl){const rs=$$('input',bl),bs=$$('label b',bl),out=$('.b-out>b',bl),bar=$('.b-bar i',bl),rev=$('.b-rev',bl),K=+bl.dataset.k,U=bl.dataset.u,m=v=>v>=9.95e8?'$'+(v/1e9).toFixed(v<1e10?1:0)+' billion':'$'+Math.round(v/1e6)+' million';
-  const fm={m:v=>v+' million',r:v=>'\u20b9'+(+v).toLocaleString('en-IN'),x:v=>v+' times',c:v=>(+v).toLocaleString('en-IN'),k:v=>'$'+(+v).toLocaleString('en-US')};
-  const run=()=>{const [a,b,x]=rs.map(r=>+r.value),y=a*b*K,v=y*x;rs.forEach((r,i)=>{bs[i].textContent=fm[bs[i].dataset.f](r.value);r.style.setProperty('--p',(r.value-r.min)/(r.max-r.min)*100+'%')});out.textContent=m(v);bar.style.transform=`scaleX(${Math.min(1,v/1.5e9).toFixed(3)})`;rev.textContent=m(y)+' in '+U};rs.forEach(r=>r.oninput=run);run()}
 /* one dot for each fund: press a measure and I walk to where I stand */
-const fu=$('.funds');if(fu){const box=$('.fdots',fu),me=$('.fme',fu),out=$('output',fu),N=184,R=8,ds=[];for(let i=0;i<N;i++){const d=document.createElement('i');d.style.transitionDelay=(i/R|0)*22+'ms';box.append(d);ds.push(d)}
+const fu=$('.funds');if(fu){const box=$('.fdots',fu),me=$('.fme',fu),out=$('output',fu),N=100,R=5,ds=[];for(let i=0;i<N;i++){const d=document.createElement('i');d.style.transitionDelay=(i/R|0)*22+'ms';box.append(d);ds.push(d)}
   let now=0,fr=0;const show=b=>{const p=+b.dataset.p,n=Math.round(N*p/100);$$('.fpick button',fu).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.fn',fu).textContent=b.dataset.n;$('.ft',fu).textContent=b.dataset.t;$('.fy',fu).textContent=b.dataset.you;$('.fm',fu).textContent=b.dataset.mid;
-    ds.forEach((d,i)=>d.classList.toggle('on',i<n));me.style.left=((n-1)/R|0)/23*100+'%';cancelAnimationFrame(fr);const a=now,t0=performance.now();const f=t=>{const q=calm?1:clamp((t-t0)/900),v=a+(p-a)*(1-(1-q)**3);out.textContent=Math.round(v)+'%';if(q<1)fr=requestAnimationFrame(f);else now=p};fr=requestAnimationFrame(f)};
+    ds.forEach((d,i)=>d.classList.toggle('on',i<n));me.style.left=((n-1)/R|0)/20*100+'%';cancelAnimationFrame(fr);const a=now,t0=performance.now();const f=t=>{const q=calm?1:clamp((t-t0)/900),v=a+(p-a)*(1-(1-q)**3);out.textContent=Math.round(v)+'%';if(q<1)fr=requestAnimationFrame(f);else now=p};fr=requestAnimationFrame(f)};
   const bs=$$('.fpick button',fu);bs.forEach(b=>b.onclick=()=>{if(b.getAttribute('aria-pressed')==='true'){ds.forEach(d=>d.classList.remove('on'));me.style.left='0%';now=0;setTimeout(()=>show(b),calm?0:420)}else show(b)});
   if(calm)show(bs[0]);else{out.textContent='0%';new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();show(bs[0])}},{threshold:.1}).observe($('.fplot',fu))}}
 
