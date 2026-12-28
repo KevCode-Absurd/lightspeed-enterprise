@@ -33,7 +33,7 @@ $$('.row:not(.open) .more').forEach(m=>m.inert=true);
 
 /* alone in 2019, then everyone arrives */
 const early=$('.early');let walk=null;if(early&&!calm){early.classList.add('live');const arts=$$('article',early),y=$('.yr b',early),me=$('.hero-me',early),tk=$('.ticks',early),fl=$('.flag',early);let p=-1,cur=0,k=0,ph=0,f=1;
-  walk=()=>{const r=early.getBoundingClientRect(),vh=innerHeight;root.classList.toggle('sun',cur===3&&r.top<34&&r.bottom>34);if(r.top>vh||r.bottom<0)return false;const goal=clamp(-r.top/(r.height-vh));if(p<0)p=goal;const d=goal-p;p+=d*.12;const t=clamp(p/.62)*7.99,w=innerWidth<760?230:330;
+  walk=()=>{const r=early.getBoundingClientRect(),vh=innerHeight;root.classList.toggle('sun',cur===3&&r.top<34&&r.bottom>34);early.classList.toggle('gone',r.bottom<vh*.8);if(r.top>vh||r.bottom<0)return false;const goal=clamp(-r.top/(r.height-vh));if(p<0)p=goal;const d=goal-p;p+=d*.12;const t=clamp(p/.62)*7.99,w=innerWidth<760?230:330;
     y.textContent=2019+Math.min(7,Math.floor(t));tk.style.transform=`translate3d(${(-t*w).toFixed(1)}px,0,0)`;fl.style.transform=`translate3d(${((3.9-t)*w).toFixed(1)}px,0,0)`;const mv=Math.abs(d)>.0012;if(mv){k+=.24;if(Math.abs(d)>.004)f=d<0?-1:1}me.style.transform=`translate3d(-50%,${mv?(-Math.abs(Math.sin(k))*7).toFixed(1):0}px,0) scaleX(${f})`;
     early.style.setProperty('--c',clamp((p-.5)/.2).toFixed(3));const i=p<.27?0:p<.55?1:p<.8?2:3;if(i!==cur){cur=i;arts.forEach((a,n)=>a.classList.toggle('on',n===i));early.classList.toggle('dawn',i===3)}return mv}}
 /* bring me a company */
