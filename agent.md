@@ -15,13 +15,13 @@ I build AI agents, try to break them, and study the business behind them. I am K
 - $10M+ in client revenue from more than 1,500 ad campaigns. I have been the customer for this software, so I know why a team pays.
 - 6,000+ tests behind the AI system I built. Four brands run on it. I can run a founder's product, test it and tell you where it breaks.
 - 3rd in the country in XAT, then an MBA in finance after engineering. I can read the product and the balance sheet, and write one page on both.
-- 15.8% a year on my own money, against 11.8% for a Nifty 500 fund. I have made investment calls, and lived with the wrong ones.
+- 15.8% a year on my own money, against 11.8% for a Nifty 500 fund. I have made investment decisions with my own money for almost six years.
 
 ## My story
 My father ran a business, and I grew up wanting to know how things worked. I studied machines first, then companies, and now I build AI agents. Each step left me with a question I still ask.
 
 ### I was building chatbots three years before ChatGPT (2019)
-I finished my mechanical engineering degree and founded AbsurdAI that October, along with a marketing consultancy that went on to earn more than ₹80 lakh. One was early and the other had customers from the start. Running both taught me to ask who needs something now, however good the technology is.
+I finished my mechanical engineering degree and founded AbsurdAI that October, along with a marketing consultancy that went on to earn more than ₹80 lakh. The chatbots were early and the consultancy had customers from the start. That difference taught me to ask who needs something now, however good the technology is.
 The question it left me: Who needs this today?
 
 ### Then I spent close to four years as the customer (2020 to 2024)
@@ -37,33 +37,33 @@ I came third in the country in XAT and did my MBA in finance at XLRI. At an M&A 
 The question it left me: What would change my mind?
 
 ### I saw AI from inside large companies (2025 to 2026)
-At Accenture I worked on an AI agent that gave senior leaders a view of their markets. At Ola Electric I worked on the Roadster launch and tracked more than 1,175 stores. At AllHome I met distributors in a very traditional trade, and looked for the incentive that would make them try an AI tool.
+At Accenture I worked on an AI agent that gave senior leaders a view of their markets. At Ola Electric I worked on the Roadster launch and tracked more than 1,175 stores. At AllHome I met distributors in a very traditional trade, and looked for the incentive that would make them try an AI tool. In each one, good technology still had to change how people worked.
 The question it left me: Will people change how they work for it?
 
 ### Now I build agents, and I try to break them (Now)
-I test my agents against a plain AI model, and the AI judges do not know which answer is mine. My ads agent won only 9 of the first 39. I fixed what they found, and then it won 34 of 40. The first result showed me what to fix.
+I test my agents against a plain AI model, and the AI judges do not know which answer is mine. My ads agent won only 9 of the first 39. I fixed what they found, and then it won 34 of 40. Now I trust an agent only after it has passed a test like this.
 The question it left me: Where does it break?
 
 ## The app I am proudest of: an AI operating system for D2C brands
 - Brings a store's orders, ads and costs into one place, checks them overnight, and gives the team one short list each morning.
-- Started 1 December 2026, built with AI coding agents. More than 6,000 automated tests. Four brands run on it today. The plan is 40 live by the end of January 2027.
-- Choice 1: code does the maths and AI explains it. Cost: a longer build.
-- Choice 2: it asks before it acts. In the pilot, Auto was on for two seconds and cut two live ad budgets. Auto now waits ten minutes. Cost: someone has to open it each morning.
-- Choice 3: plain files for memory. 92.7% of questions answered correctly against 68.8% for a graph database, in my own test. Cost: a feature that looks good in a demo.
+- Started 1 December 2026, built with AI coding agents. More than 6,000 automated tests. Four brands run on it today. I plan to have 40 live by the end of January 2027.
+- Choice 1: code does the maths and AI explains it. It took longer to build.
+- Choice 2: it asks before it acts. In the pilot, Auto was on for two seconds and cut two live ad budgets. Auto now waits ten minutes. It is slower, and the owner stays in control.
+- Choice 3: plain files for memory. 92.7% of questions answered correctly against 68.8% for a graph database, in my own test. I gave up a feature that looks good in a demo.
 - Product: https://useaiblocks.com/d2c/founders
 
 - Tests: my Meta ads agent won 9 of its first 39 blind comparisons with a plain model, and 34 of 40 after fixes. The judges were AI models, and they also marked the unchanged plain answers lower the second time, so the true gap is smaller.
 
 ## The company I would back: Kily
-- Who needs this today? Any brand that sells in more than one place. In the year to March, 2,468 brands advertised on Zepto alone. Many of them probably sell on Amazon, Flipkart and a website of their own too.
-- Do customers stay and pay again? Kily says more than 50 brands use it, including ITC and Unilever. It has not published a customer result I could check, so this is the first thing to ask for.
+- Who needs this today? Any brand that sells in more than one place. In the year to March, 2,468 brands advertised on Zepto alone. A brand that also sells on Amazon, Flipkart and its own site has four sets of ads to run.
+- Do customers stay and pay again? Kily says more than 50 brands use it, including ITC and Unilever. I would ask how many have paid for a second year, and what their profit was before and after.
 - What is left after every cost? Plans start at $3,500 a year, and Kily also takes a share of sales. The share is what matters. At half a percent, a company that runs $20 billion of sales earns $100 million.
 - Will people change how they work for it? They will if someone they already trust brings it in. WPP Media built its commerce planner with Kily, so an agency can take it to many brands at once.
 - Where does it break? When every brand has an agent bidding for it, good bidding stops being an advantage. What helps then is knowing the margin, the stock and the price everywhere at once.
 - What would change my mind? Flipkart now gives sellers a free AI ads tool, and a rival of Kily helped to build it. So a dashboard will not be enough. These three things need to be true within 18 months.
 
 How the market gets bigger:
-- Today $3.1B Ads on marketplaces and quick commerce What brands in India spent here in 2025. It is expected to reach $8.1 billion by 2031, and I assume the software that runs the ads keeps about 3%.
+- Today $3.1B Ads on marketplaces and quick commerce What brands in India spent here in 2025. It is expected to reach $8.1 billion by 2031, and every brand here already has a budget and a person who runs it.
 - Next $55–60B Brands' own stores What D2C brands are expected to sell by 2030. The same agent could run Meta, Google and Shopify, and show one profit figure for all of them.
 - Then $200B The whole profit line, in any country What the world spends on retail ads in 2026. An engine that knows sales, stock and margin can also plan inventory and support credit.
 
@@ -97,13 +97,13 @@ How the market gets bigger:
 - What I noticed: Hemant Mohapatra has said that filtering and making the materials is the slow part, so I would start there.
 - What I would do: Rank the candidates by how hard they are to make and what they would cost. Then map 20 companies that would buy a better thermal material.
 - It worked if: Fewer dead ends in the lab, and three conversations with real buyers.
-- Why me: I am a mechanical engineer. I am not a materials scientist, so I would learn this one from the team.
+- Why me: I am a mechanical engineer, so I have studied heat and manufacturing.
 
-## Five ways of looking at a company
-- As a builder, I can run the product and find where it breaks. I read the paper, run the code and try to break the product. Then I test it blind against a plain AI model and write one page on whether it works. My own ads agent lost most of its first test, and that taught me to do this before anyone believes the demo.
+## What I can do in each role
+- As a builder, I can run the product and find where it breaks. I read the paper, run the code and try to break the product. Then I test it blind against a plain AI model and write one page on whether it works.
 - As a buyer, I can tell you who will pay and why they stay. For close to four years I worked inside the software that brands and agencies pay for. I ask who signs, which budget it comes from, what it replaces, and what breaks on the day they switch it off.
 - As a founder, I can find technical people early. I founded an AI company in 2019 and I build in the open today. The best first message to an engineer comes after using their project, so I can run it, note what I found and write to them about that.
-- As an analyst, I can take a company from the first list to the memo. At Acumen Advisors I helped take more than 1,000 companies down to about 60, wrote over 50 one-pagers and prepared three deal books. The one-pager on Kily shows how I write now, with the market, the returns, the risks and what has to be true.
+- As an analyst, I can take a company from the first list to the memo. At Acumen Advisors I helped take more than 1,000 companies down to about 60, wrote over 50 one-pagers and prepared three deal books. The one-pager on Kily shows how I write now, with the market, the risks and what has to be true.
 - As an operator, I can give portfolio teams agents that work. My library has about 500 agents and my operating system runs on four brands. I can sit with a portfolio team, find the job that takes the most time, and leave them with an agent and the tests that show when it fails.
 
 ## First three months
@@ -126,5 +126,5 @@ How the market gets bigger:
 ## Investing my own money
 15.8% a year (XIRR) since February 2021. A Nifty 500 fund on the same cash flows returned 11.8%. Sharpe ratio 0.68 against a median of 0.43, better than 96% of 184 diversified Indian equity funds, January 2022 to December 2026.
 
-## Why venture
-Why venture Why I would be good at this Today a small team can build in a month what used to take a year, so more of the risk sits in whether the product works and who will pay for it. I have worked on both, as someone who builds AI agents and as someone who bought software for close to four years. I have also backed my own views with my own money for almost six years. I have been wrong as well. I started a chatbot company before most businesses were ready for one, and I held one share from ₹100 down to ₹23. That is why my page on Kily says what would make me pass. I have not closed a venture deal yet, and I would like to learn that part at Lightspeed. I founded AI Blocks and still run it. If I joined Lightspeed, I would step back from it. I live in Coimbatore and can move to Bengaluru within 15 to 20 days.
+## Why I would be good at this
+Today a small team can build in a month what used to take a year. So an investor has to know two things early, which are whether the product works and who will pay for it. I test AI agents every day, and I spent close to four years buying the software that founders want to sell. I also change my mind when the facts change. My own agent lost its first test, so I fixed it and tested it again. I held one share from ₹100 down to ₹23, and it taught me to write down early what would prove me wrong. My page on Kily does that. I would like to do this work for many founders, from their first cheque onwards. I would step back from running AI Blocks to join Lightspeed. I live in Coimbatore and can move to Bengaluru within 15 to 20 days.
