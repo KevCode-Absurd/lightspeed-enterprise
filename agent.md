@@ -8,7 +8,7 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Kily: kily.html, or Kevin-Mark-Kily-one-pager.pdf
 
 ## In short
-I can find the founder, test the AI and check the numbers. I am Kevin, an engineer. I have founded four companies, built AI for senior leaders, bought the software that founders sell, worked in M&A and invested my own money. I want to use all of it to find technical founders for Lightspeed.
+I'm Kevin, an engineer. I've founded four companies, built AI for senior leaders, bought the software that founders sell, worked in M&A and invested my own money. I want to use all of it to find technical founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. The first was an AI chatbot company, three years before ChatGPT. I know what it is like to sell a new technology, so I can ask a technical founder who will pay for it.
