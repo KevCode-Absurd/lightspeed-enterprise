@@ -9,8 +9,8 @@ I am a mechanical engineer with an MBA in finance. I build AI agents and test th
 
 ## The app I am proudest of: an AI operating system for D2C brands
 - What it does: brings a store's orders, ads and costs into one place, checks them overnight, gives the team one short list each morning.
-- Built since 1 December 2026 with AI coding agents. More than 6,000 automated tests. Two brands ran on live data in a pilot.
-- Plan, not yet done: about 40 brands over the next two months.
+- Built since 1 December 2026 with AI coding agents. More than 6,000 automated tests. Four brands run on it today.
+- Plan, not yet done: 40 brands live by the end of January 2027.
 - Choice 1: code does the maths and AI explains it. Cost: slower to build.
 - Choice 2: it asks before it acts. In the pilot, Auto was on for two seconds and cut two live ad budgets. Auto now waits ten minutes. Cost: someone has to open it each morning.
 - Choice 3: plain files for memory. 92.7% of questions answered correctly against 68.8% for a graph database, in my own test. Cost: gave up a feature that looks good in a demo.
@@ -31,7 +31,7 @@ I am a mechanical engineer with an MBA in finance. I build AI agents and test th
 ## Before this
 - 2019: B.E. Mechanical Engineering, Anna University, Chennai. Summer 2017 at Icam, Lille.
 - October 2019: founded AbsurdAI (chatbots for businesses) and Xperuse (marketing consultancy, more than Rs 80 lakh earned).
-- 2020 to 2024: performance marketing. 1,000+ campaigns, more than $8 million in client revenue. A jewellery brand grew from Rs 5 lakh to Rs 70 lakh a month in three years; repeat buyers went from 10% to 30%.
+- 2020 to 2024: performance marketing. 1,000+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work. A jewellery brand grew from Rs 5 lakh to Rs 70 lakh a month in three years; repeat buyers went from 10% to 30%.
 - Peach Bucket: my own childproofing brand, run end to end. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II exam written, result awaited.
 - 2025: M&A at Acumen Advisors. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
@@ -41,7 +41,10 @@ I am a mechanical engineer with an MBA in finance. I build AI agents and test th
 - September 2026 to now: founder, AI Blocks.
 
 ## Investing my own money
-15.8% a year (XIRR) since February 2021. Nifty 500 fund on the same cash flows: 11.8%. World index in rupees: 19.4%, which did better than me. Most of the money is in global index funds. A small part is in companies I pick.
+15.8% a year (XIRR) since February 2021. Nifty 500 fund on the same cash flows: 11.8%.
+- Sharpe ratio 0.68 against a median of 0.43: better than 96% of 184 diversified Indian equity funds, January 2022 to December 2026.
+- Sortino 1.15 against 0.68 (better than 96%). Calmar 1.06 against 0.64 (better than 98%).
+- The portfolio has held shares, global funds, gold and cash funds, and had the smallest worst fall in the group.
 - Same weeks of early 2022, similar small amounts: Rs 100 in Bank of Maharashtra became Rs 431, Rs 100 in 3i Infotech became Rs 23, before dividends. I still hold the first and sold the second in December 2026.
 - Lessons: let winners run, cut losers early, set a target price, and when one leg of a thesis breaks, look at all of it again.
 

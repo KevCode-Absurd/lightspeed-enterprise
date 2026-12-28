@@ -7,11 +7,12 @@ const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 const tb=$('.theme'),KEY='km-theme-e';
 const label=()=>{const d=root.dataset.theme==='dark';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.querySelector('span').textContent=d?'Light':'Dark';
   $('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--bg').trim()};
-tb.onclick=()=>{root.classList.add('fade');root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(KEY,root.dataset.theme)}catch{}label();setTimeout(()=>root.classList.remove('fade'),500)};label();
+const flip=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(KEY,root.dataset.theme)}catch{}label()};
+tb.onclick=()=>{if(document.startViewTransition&&!calm){const r=tb.getBoundingClientRect();root.style.setProperty('--vx',r.left+r.width/2+'px');root.style.setProperty('--vy',r.top+r.height/2+'px');root.classList.add('vt');document.startViewTransition(flip).finished.finally(()=>root.classList.remove('vt'))}else{root.classList.add('fade');flip();setTimeout(()=>root.classList.remove('fade'),500)}};label();
 
 /* menu */
 const menu=$('.menu'),mb=$('.menu-open'),rest=$$('main,footer');
-const setMenu=o=>{menu.classList.toggle('on',o);menu.inert=!o;mb.setAttribute('aria-expanded',o);rest.forEach(e=>e.inert=o);root.classList.toggle('lock',o);o?$('.menu-close').focus():mb.focus({preventScroll:true})};
+const setMenu=o=>{menu.classList.toggle('on',o);menu.inert=!o;mb.setAttribute('aria-expanded',o);rest.forEach(e=>e.inert=o);root.classList.toggle('lock',o);len&&(o?len.stop():len.start());o?$('.menu-close').focus():mb.focus({preventScroll:true})};
 menu.inert=true;mb.onclick=()=>setMenu(true);$('.menu-close').onclick=()=>setMenu(false);
 $$('.menu nav a').forEach(a=>a.onclick=()=>setMenu(false));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('on'))setMenu(false)});
@@ -45,5 +46,15 @@ function tick(){raf=0;let busy=false;const vh=innerHeight;
 addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);
 if(matchMedia('(hover:hover)').matches)addEventListener('mousemove',e=>{if(scrollY>innerHeight)return;mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;kick()},{passive:true});
 document.fonts?.ready.then(kick);kick();
+
+/* one dot for each fund: press a measure and I walk to where I stand */
+const fu=$('.funds');if(fu){const box=$('.fdots',fu),me=$('.fme',fu),out=$('output',fu),N=184,R=8,ds=[];for(let i=0;i<N;i++){const d=document.createElement('i');d.style.transitionDelay=(i/R|0)*22+'ms';box.append(d);ds.push(d)}
+  let now=0,fr=0;const show=b=>{const p=+b.dataset.p,n=Math.round(N*p/100);$$('.fpick button',fu).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.fn',fu).textContent=b.dataset.n;$('.ft',fu).textContent=b.dataset.t;$('.fy',fu).textContent=b.dataset.you;$('.fm',fu).textContent=b.dataset.mid;
+    ds.forEach((d,i)=>d.classList.toggle('on',i<n));me.style.left=((n-1)/R|0)/23*100+'%';cancelAnimationFrame(fr);const a=now,t0=performance.now();const f=t=>{const q=calm?1:clamp((t-t0)/900),v=a+(p-a)*(1-(1-q)**3);out.textContent=Math.round(v)+'%';if(q<1)fr=requestAnimationFrame(f);else now=p};fr=requestAnimationFrame(f)};
+  const bs=$$('.fpick button',fu);bs.forEach(b=>b.onclick=()=>{if(b.getAttribute('aria-pressed')==='true'){ds.forEach(d=>d.classList.remove('on'));me.style.left='0%';now=0;setTimeout(()=>show(b),calm?0:420)}else show(b)});
+  if(calm)show(bs[0]);else{out.textContent='0%';new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();show(bs[0])}},{threshold:.35}).observe($('.fplot',fu))}}
+
+/* smooth wheel scrolling; touch keeps the phone's own */
+let len;if(!calm&&window.Lenis){root.style.scrollBehavior='auto';len=new Lenis({autoRaf:true,lerp:.11,allowNestedScroll:true,anchors:{offset:-76}})}
 window.KM={$,$$,calm,clamp};
 })();
